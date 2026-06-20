@@ -1,0 +1,45 @@
+/* General page styling */
+body {
+  background-color: lightblue;
+  font-family: Arial, sans-serif;
+  margin: 0;
+}
+
+/* This centers the form in the middle of the screen */
+.page-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+/* The form itself */
+.login-form {
+  background: white;
+  padding: 30px;
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column; /* This makes inputs stack vertically */
+  gap: 15px;              /* Adds space between items */
+  width: 300px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+}
+
+/* Style the button */
+button {
+  background-color: green;
+  color: white;
+  padding: 10px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+button:hover {
+  background-color: darkgreen;
+}
